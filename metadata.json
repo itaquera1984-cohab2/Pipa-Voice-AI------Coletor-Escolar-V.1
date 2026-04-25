@@ -1,0 +1,6 @@
+{
+  "name": "PIPA Voice AI - Coletor Escolar",
+  "description": "Sistema leve para coleta e análise de fluência leitora escolar autônomo com IA.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI Analysis", "Voice Recording", "Educational Metrics"]
+}
